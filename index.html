@@ -738,7 +738,7 @@ We rent you the ride</h2>
     let cur=null; cards.forEach(c=>{ if(tops.get(c)-sy<=140) cur=c.id; });
     document.querySelectorAll('.pn-tab').forEach(a=>{ const on=a.dataset.spy===cur; a.classList.toggle('on',on); if(on) a.setAttribute('aria-current','true'); else a.removeAttribute('aria-current'); });
     const ft=$('s-foot'); ft.classList.toggle('tall', ft.offsetHeight>vh*.85);
-    const mb=$('mbar'); if(mb){ const hb=$('s-hero').getBoundingClientRect().bottom; mb.classList.toggle('on', hb<80); }
+    const mb=$('mbar'); if(mb){ const hb=$('s-hero').getBoundingClientRect().bottom; mb.classList.toggle('on', hb<80 || scrollY>innerHeight*0.8); }
   }
   addEventListener('scroll',()=>{ if(!ticking){ ticking=true; requestAnimationFrame(update); } },{passive:true});
   addEventListener('resize',measure);
