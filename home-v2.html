@@ -848,15 +848,17 @@ We rent you the ride</h2>
 .price .p-amt{display:inline-flex;align-items:baseline;color:var(--li);font:600 20px/1.2 var(--num);letter-spacing:-.2px}
 .price .p-amt span,.price .p-amt b{font:inherit;color:inherit;letter-spacing:inherit}
 .tnc{margin:-16px 0 0;font-size:12px;line-height:16px;color:var(--pu-200);opacity:.8}
-.hero h1 em{white-space:normal;text-wrap:balance;line-height:1.08}
+.hero h1 em{white-space:normal;text-wrap:balance}
 .mbar .p .mt{display:block;font-size:10px;opacity:.75;margin-top:2px}
 .mbar .p b span{font:inherit}
 @container st (min-width:900px){
+  .hero h1{font-size:min(64px,4.6cqw);line-height:1.1;gap:2px;letter-spacing:-.8px}
   .price{font-size:20px}
   .price .p-amt{font-size:26px}
   .tnc{margin-top:-28px;font-size:13px}
 }
 @container st (max-width:899px){
+  .hero h1{font-size:34px;line-height:40px;gap:0}
   .price{font-size:14px}
   .price .p-amt{font-size:18px}
   .tnc{margin-top:-12px}
