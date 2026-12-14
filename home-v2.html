@@ -843,23 +843,23 @@ We rent you the ride</h2>
 .f-brand .copy{margin-top:8px}
 .f-app .fh{margin-bottom:12px}
 
-/* v5: starting price + T&C */
-.price{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;color:var(--pu-200);font-size:18px;line-height:1.3}
-.price .p-amt{display:inline-flex;align-items:baseline;color:var(--li);font:700 40px/1 var(--num);letter-spacing:-.8px}
-.price .p-amt span{font:600 24px/1 var(--brand);margin-left:2px}
-.tnc{margin:-12px 0 0;font-size:12px;line-height:16px;color:var(--pu-200);opacity:.8}
-.hero h1 em{white-space:normal}
+/* v5: starting price + T&C, sized like the original ticks row */
+.price{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px;color:var(--pu-200);font-size:16px;line-height:1.3;font-weight:400}
+.price .p-amt{display:inline-flex;align-items:baseline;color:var(--li);font:600 20px/1.2 var(--num);letter-spacing:-.2px}
+.price .p-amt span,.price .p-amt b{font:inherit;color:inherit;letter-spacing:inherit}
+.tnc{margin:-16px 0 0;font-size:12px;line-height:16px;color:var(--pu-200);opacity:.8}
+.hero h1 em{white-space:normal;text-wrap:balance}
 .mbar .p .mt{display:block;font-size:10px;opacity:.75;margin-top:2px}
 .mbar .p b span{font:inherit}
 @container st (min-width:900px){
-  .price{font-size:22px}
-  .price .p-amt{font-size:64px;letter-spacing:-1.2px}
-  .price .p-amt span{font-size:32px}
-  .tnc{margin-top:-26px;font-size:13px}
+  .price{font-size:20px}
+  .price .p-amt{font-size:26px}
+  .tnc{margin-top:-28px;font-size:13px}
 }
 @container st (max-width:899px){
-  .price .p-amt{font-size:36px}
-  .tnc{margin-top:-10px}
+  .price{font-size:14px}
+  .price .p-amt{font-size:18px}
+  .tnc{margin-top:-12px}
 }
 </style>
 </body></html>
